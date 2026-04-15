@@ -1,1 +1,2 @@
 Temporary file
+New line in temp file
